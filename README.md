@@ -1,6 +1,6 @@
-# Lumen Data · Brand assets
+# Fronesa · Brand assets
 
-Imágenes públicas de marca de Lumen Data (logo y publicaciones de redes sociales).
+Imágenes públicas de marca de Fronesa (logo y publicaciones de redes sociales).
 Este repositorio es **público a propósito**: sus archivos se usan como enlaces directos para programar publicaciones. No guardes aquí código, datos de clientes ni nada privado.
 
 ## Estructura
@@ -9,4 +9,4 @@ Este repositorio es **público a propósito**: sus archivos se usan como enlaces
 
 ## Paleta
 - Azul marino `#0F1B2D` · Ámbar `#F5A623` · Crema `#FFF8EC`
-- Tipografía: Inter
+- Tipografía: Inter · Bajada: "Entiende tu negocio" · Logo: φ (anillo + tallo ámbar)
